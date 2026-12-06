@@ -53,7 +53,6 @@ I'm passionate about exploring the possibilities of **Artificial Intelligence, M
 
 ### 🛠️ Tools & Technologies
 
-![Git](https://img.shields.io/badge/Git-0D1117?style=for-the-badge&logo=git&logoColor=F05032)
 ![GitHub](https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=FFFFFF)
 ![Google Colab](https://img.shields.io/badge/Google_Colab-0D1117?style=for-the-badge&logo=googlecolab&logoColor=F9AB00)
 ![VS Code](https://img.shields.io/badge/VS_Code-0D1117?style=for-the-badge&logo=visualstudiocode&logoColor=007ACC)
@@ -84,17 +83,7 @@ A Python-based machine learning project exploring the identification of potentia
 
 ---
 
-## 📊 GITHUB COMMAND CENTER
 
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=primejoy&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00E5FF&icon_color=00E5FF&text_color=FFFFFF" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=primejoy&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00E5FF&text_color=FFFFFF" />
-
-<img src="https://streak-stats.demolab.com/?user=primejoy&theme=tokyonight&hide_border=true&background=0D1117&ring=00E5FF&fire=00E5FF&currStreakLabel=00E5FF" width="90%" />
-
-</div>
 
 ---
 
